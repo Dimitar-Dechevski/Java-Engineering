@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="c75dabab-7f07-4fa8-ad01-5d4bb483ae86" name="Changes" comment="initial commit">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Dimitar-Dechevski&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Dimitar-Dechevski/Java-Engineering.git&quot;,
+    &quot;accountId&quot;: &quot;462d257f-b4cc-485e-a791-0636cd25ea54&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0185820266622034" />
+      <entry key="MS500" value="1.542836609193833" />
+      <entry key="S2" value="4.34328610402032" />
+      <entry key="S5" value="7.950879597062514" />
+      <entry key="S10" value="11.350747627151868" />
+      <entry key="S30" value="25.17685905757176" />
+      <entry key="S60" value="39.019552875883434" />
+      <entry key="M2" value="52.37372660967598" />
+      <entry key="M5" value="72.8857656204376" />
+      <entry key="M10" value="94.57038324338534" />
+      <entry key="M15" value="107.33636791097975" />
+      <entry key="M30" value="125.0510916517899" />
+      <entry key="H1" value="136.44009296737363" />
+      <entry key="H2" value="142.92186525867035" />
+      <entry key="H4" value="146.38273214971238" />
+      <entry key="D1" value="149.3859353534018" />
+      <entry key="W1" value="149.91199816845244" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="3.138704074834516E-95" />
+      <entry key="S5" value="1.580156669261673E-38" />
+      <entry key="S10" value="1.257042974833254E-19" />
+      <entry key="S30" value="5.057435054723813E-7" />
+      <entry key="S60" value="8.269725860426745E-4" />
+      <entry key="M2" value="0.045480961782949886" />
+      <entry key="M5" value="0.629290636455722" />
+      <entry key="M10" value="1.5724960996583544" />
+      <entry key="M15" value="2.142542090121279" />
+      <entry key="M30" value="2.924809013472845" />
+      <entry key="H1" value="3.4196498984136796" />
+      <entry key="H2" value="3.698254711002164" />
+      <entry key="H4" value="3.8461165469105882" />
+      <entry key="D1" value="3.9739241545172583" />
+      <entry key="W1" value="3.996264243960686" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.14608736944339593" />
+      <entry key="MS500" value="1.1189232542233956" />
+      <entry key="S2" value="4.11641455380857" />
+      <entry key="S5" value="7.817134600118948" />
+      <entry key="S10" value="11.25747381228592" />
+      <entry key="S30" value="25.111015218995714" />
+      <entry key="S60" value="38.972118014604014" />
+      <entry key="M2" value="52.3829745867813" />
+      <entry key="M5" value="73.48398870686462" />
+      <entry key="M10" value="96.1177551849961" />
+      <entry key="M15" value="109.45862060190147" />
+      <entry key="M30" value="127.96342035620565" />
+      <entry key="H1" value="139.85278250002168" />
+      <entry key="H2" value="146.61643940539412" />
+      <entry key="H4" value="150.2269555393379" />
+      <entry key="D1" value="153.35953638998262" />
+      <entry key="W1" value="153.9082160634707" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NTmn4lZBX2WFu45FWaZpI55uvs" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Java24.executor": "Run",
+    "Application.Main.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/Java/Java-Engineering/Programming-Basics/01-First-Steps-In-Coding",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.jshint": "",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "SDKs",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2"
+  },
+  "keyToStringList": {
+    "com.intellij.ide.scratch.ScratchImplUtil$2/New Scratch File": [
+      "JAVA"
+    ]
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\Java\Java-Engineering\Programming-Basics\01-First-Steps-In-Coding" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\Java\Java-Engineering\Programming-Basics\01-First-Steps-In-Coding\src" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="Java24" type="Application" factoryName="Application">
+      <option name="ALTERNATIVE_JRE_PATH" value="C:/Program Files/Java/jdk-24" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <module name="Java-Engineering" />
+      <option name="PROGRAM_PARAMETERS" value="local" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c75dabab-7f07-4fa8-ad01-5d4bb483ae86" name="Changes" comment="" />
+      <created>1797279594696</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797279594696</updated>
+    </task>
+    <task id="LOCAL-00001" summary="initial commit">
+      <option name="closed" value="true" />
+      <created>1797455417386</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1797455417387</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="initial commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="initial commit" />
+  </component>
+</project>
