@@ -7,33 +7,41 @@ public class FuelTankPart2 {
         String fuelType = scanner.nextLine();
         double fuelQuantityInLiters = Double.parseDouble(scanner.nextLine());
         String hasClubCard = scanner.nextLine();
-        double totalFuelCost = 0.00;
+        double totalFuelCost;
 
-        switch (fuelType) {
-            case "Gas":
-                totalFuelCost = fuelQuantityInLiters * 0.93;
-                if (hasClubCard.equals("Yes")) {
-                    totalFuelCost = totalFuelCost - (fuelQuantityInLiters * 0.08);
-                }
-                break;
-            case "Diesel":
-                totalFuelCost = fuelQuantityInLiters * 2.33;
-                if (hasClubCard.equals("Yes")) {
-                    totalFuelCost = totalFuelCost - (fuelQuantityInLiters * 0.12);
-                }
-                break;
-            case "Gasoline":
-                totalFuelCost = fuelQuantityInLiters * 2.22;
-                if (hasClubCard.equals("Yes")) {
-                    totalFuelCost = totalFuelCost - (fuelQuantityInLiters * 0.18);
-                }
-                break;
-        }
+        if (fuelType.equals("Gas")) {
+            totalFuelCost = fuelQuantityInLiters * 0.93;
+            if (hasClubCard.equals("Yes")) {
+                totalFuelCost = totalFuelCost - (fuelQuantityInLiters * 0.08);
+            }
 
-        if (fuelQuantityInLiters >= 20 && fuelQuantityInLiters <= 25) {
-            totalFuelCost -= totalFuelCost * 8 / 100;
-        } else if (fuelQuantityInLiters > 25) {
-            totalFuelCost -= totalFuelCost * 10 / 100;
+            if (fuelQuantityInLiters >= 20 && fuelQuantityInLiters <= 25) {
+                totalFuelCost -= totalFuelCost * 8 / 100;
+            } else if (fuelQuantityInLiters > 25) {
+                totalFuelCost -= totalFuelCost * 10 / 100;
+            }
+        } else if (fuelType.equals("Diesel")) {
+            totalFuelCost = fuelQuantityInLiters * 2.33;
+            if (hasClubCard.equals("Yes")) {
+                totalFuelCost = totalFuelCost - (fuelQuantityInLiters * 0.12);
+            }
+
+            if (fuelQuantityInLiters >= 20 && fuelQuantityInLiters <= 25) {
+                totalFuelCost -= totalFuelCost * 8 / 100;
+            } else if (fuelQuantityInLiters > 25) {
+                totalFuelCost -= totalFuelCost * 10 / 100;
+            }
+        } else {
+            totalFuelCost = fuelQuantityInLiters * 2.22;
+            if (hasClubCard.equals("Yes")) {
+                totalFuelCost = totalFuelCost - (fuelQuantityInLiters * 0.18);
+            }
+
+            if (fuelQuantityInLiters >= 20 && fuelQuantityInLiters <= 25) {
+                totalFuelCost -= totalFuelCost * 8 / 100;
+            } else if (fuelQuantityInLiters > 25) {
+                totalFuelCost -= totalFuelCost * 10 / 100;
+            }
         }
 
         System.out.printf("%.2f lv.", totalFuelCost);
